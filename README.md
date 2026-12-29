@@ -1,40 +1,56 @@
-# Hi, I'm Suhas 
 
-**Software Engineer | Python | AI Engineering**
 
-I'm a software engineer interested in building useful software, understanding how systems work, and exploring the intersection of software engineering and AI.
+# Hi, I'm Suhas 👋
 
-Currently working at **Scienaptic AI**, while continuously learning, experimenting, and building projects with Python and AI technologies.
+### Software Engineer | Python | Exploring AI Engineering
 
-### A little about me
+I'm a Software Engineer at **Scienaptic AI**, working on business rule engines and financial decisioning systems.
 
-- 💻 Software Engineer at Scienaptic AI
+I enjoy understanding how software works under the hood, building practical applications, and exploring how AI is changing the way we build software.
+
+---
+
+### 💻 About Me
+
+- 👨‍💻 Software Engineer at [Scienaptic AI](https://www.scienaptic.ai/)
 - 🎓 B.E. in Information Science and Engineering (2025)
-- 🐍 Working with Python, FastAPI, SQL and backend technologies
-- 🤖 Exploring AI engineering, LLM applications, and AI agents
-- 🧠 Interested in system design, software architecture, and problem-solving
-- ✍️ I enjoy reading, writing, and sharing what I learn.
+- 🏦 Experience building business rule engine implementations for financial institutions and fintech companies.
+- 🤖 Exploring LLM applications, AI agents, and agentic systems.
+- 🛠️ Interested in system design, software architecture, and building reliable software.
+- 📚 Reader, writer, and lifelong learner.
 
-### Technologies & Tools
+### ⚙️ Tech Stack
 
-**Languages:** Python, Java, C
+**Languages**
 
-**Backend:** FastAPI, REST APIs, SQLAlchemy
+Python · Java · C · SQL
 
-**Databases:** PostgreSQL, MySQL, Redis
+**Backend & Databases**
 
-**AI & Emerging Technologies:** LLMs, LangChain, LangGraph, MCP
+FastAPI · REST APIs · SQLAlchemy · PostgreSQL · MySQL · Redis
 
-**Tools:** Git, GitHub, Docker, VS Code
+**AI & Emerging Technologies**
 
-### What I'm working on
+LLMs · LangChain · LangGraph · MCP
 
-- Strengthening my Python and software engineering fundamentals.
-- Building practical applications using FastAPI and PostgreSQL.
-- Exploring LLM-powered applications, agents, and MCP servers.
-- Understanding how to build reliable, production-ready AI systems.
+**Tools**
 
-### Connect with me
+Git · GitHub · Docker · VS Code
+
+### 🚀 What I'm Exploring
+
+- Building practical applications with Python and FastAPI.
+- Exploring LLM-powered applications and AI agents.
+- Understanding agentic workflows and MCP.
+- Learning how to design and build reliable AI systems.
+
+### 🌱 Beyond Code
+
+I enjoy reading philosophy, psychology, and technology books. I also write to organise my thoughts, understand ideas, and document my learning.
+
+I believe good engineers never stop being curious.
+
+### 📫 Connect With Me
 
 - [LinkedIn](https://www.linkedin.com/in/suhas-k-p-61a41122a/)
 - [X (Twitter)](https://x.com/Suhas_K_P_/)
@@ -42,4 +58,5 @@ Currently working at **Scienaptic AI**, while continuously learning, experimenti
 
 ---
 
-*Always learning. Always building.*
+*Building things, understanding systems, and staying curious.*
+
